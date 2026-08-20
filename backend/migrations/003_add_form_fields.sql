@@ -1,0 +1,3 @@
+ALTER TABLE goods_receipts
+  ADD COLUMN IF NOT EXISTS company_name VARCHAR(255),
+  ADD COLUMN IF NOT EXISTS department_name VARCHAR(255);
